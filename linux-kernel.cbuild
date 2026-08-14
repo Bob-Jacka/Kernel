@@ -1,0 +1,7 @@
+Pipeline "kernel"
+{
+    Stage: "Assemble"
+    Stage: "Compile"
+    Stage: "Link"
+    Stage: "Deploy"
+}
